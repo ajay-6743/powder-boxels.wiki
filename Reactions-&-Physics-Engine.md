@@ -1,0 +1,6 @@
+#  Reactions & Physics Engine 
+
+  
+* 🌡️ Thermodynamics & State ChangesTemperature Tracking: Every pixel maintains an individual temperature value.   Melting & Freezing: When an element exceeds its melting threshold (h), it transforms into its liquid state. When it drops below its freezing/condensation threshold (c), it solidifies or condenses.   Ignition & Explosions: High temperatures exceeding ignition points (i) trigger burning or explosive chain reactions (x).   
+* 🧪 Chemical Interaction MatrixElements interact when adjacent to one another based on a procedural and predefined reaction registry (RXS).   Examples include acid dissolution of metals and minerals, water extinguishing fire or reacting with sodium to produce hydrogen, and biological decomposition over time.  
+* 🚶‍♂️ Life and Mobility MechanicsWalkers, Swimmers, and Flyers: Living creatures utilize mobility vectors (WK) allowing them to walk on solid ground, swim in liquids, or fly through gases.   Aging and Decay: Organisms have finite lifespans (LF), eventually decaying into carcasses, bones, or ash. 
